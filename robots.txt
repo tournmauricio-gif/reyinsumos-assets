@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reyinsumos.com.ar/sitemap.xml
